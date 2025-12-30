@@ -2,21 +2,21 @@
 ## Ubuntu/Linux Server Security Configuration
 
 ## Table of Contents
-1. [[USB Storage Disable](https://claude.ai/chat/83db557c-f94e-4274-a01c-52b1b9a5235f#1-usb-storage-disable)](#1-usb-storage-disable)
-2. [[Filesystem Hardening](https://claude.ai/chat/83db557c-f94e-4274-a01c-52b1b9a5235f#2-filesystem-hardening)](#2-filesystem-hardening)
-3. [[System Updates](https://claude.ai/chat/83db557c-f94e-4274-a01c-52b1b9a5235f#3-system-updates)](#3-system-updates)
-4. [[AppArmor Configuration](https://claude.ai/chat/83db557c-f94e-4274-a01c-52b1b9a5235f#4-apparmor-configuration)](#4-apparmor-configuration)
-5. [[GRUB Security](https://claude.ai/chat/83db557c-f94e-4274-a01c-52b1b9a5235f#5-grub-security)](#5-grub-security)
-6. [[Kernel Hardening](https://claude.ai/chat/83db557c-f94e-4274-a01c-52b1b9a5235f#6-kernel-hardening)](#6-kernel-hardening)
-7. [[Core Dumps Management](https://claude.ai/chat/83db557c-f94e-4274-a01c-52b1b9a5235f#7-core-dumps-management)](#7-core-dumps-management)
-8. [[Login Banners](https://claude.ai/chat/83db557c-f94e-4274-a01c-52b1b9a5235f#8-login-banners)](#8-login-banners)
-9. [[Service Hardening](https://claude.ai/chat/83db557c-f94e-4274-a01c-52b1b9a5235f#9-service-hardening)](#9-service-hardening)
-10. [[Firewall Configuration](https://claude.ai/chat/83db557c-f94e-4274-a01c-52b1b9a5235f#10-firewall-configuration)](#10-firewall-configuration)
-11. [[Time Synchronization](https://claude.ai/chat/83db557c-f94e-4274-a01c-52b1b9a5235f#11-time-synchronization)](#11-time-synchronization)
-12. [[Cron Access Control](https://claude.ai/chat/83db557c-f94e-4274-a01c-52b1b9a5235f#12-cron-access-control)](#12-cron-access-control)
-13. [[Network Security](https://claude.ai/chat/83db557c-f94e-4274-a01c-52b1b9a5235f#13-network-security)](#13-network-security)
-14. [[SSH Hardening](https://claude.ai/chat/83db557c-f94e-4274-a01c-52b1b9a5235f#14-ssh-hardening)](#14-ssh-hardening)
-15. [[Sudo Configuration](https://claude.ai/chat/83db557c-f94e-4274-a01c-52b1b9a5235f#15-sudo-configuration)](#15-sudo-configuration)
+1. [[USB Storage Disable]
+2. [[Filesystem Hardening]
+3. [[System Updates]
+4. [[AppArmor Configuration]
+5. [[GRUB Security]
+6. [[Kernel Hardening]
+7. [[Core Dumps Management]
+8. [[Login Banners]
+9. [[Service Hardening]
+10. [[Firewall Configuration]
+11. [[Time Synchronization]
+12. [[Cron Access Control]
+13. [[Network Security]
+14. [[SSH Hardening]
+15. [[Sudo Configuration]
 
 ## Overview
 
