@@ -11,12 +11,12 @@
 7. [Core Dumps Management]
 8. [Login Banners]
 9. [Service Hardening]
-10.[Firewall Configuration]
-11.[Time Synchronization]
-12.[Cron Access Control]
-13.[Network Security]
-14.[SSH Hardening]
-15.[Sudo Configuration]
+10. [Firewall Configuration]
+11. [Time Synchronization]
+12. [Cron Access Control]
+13. [Network Security]
+14. [SSH Hardening]
+15. [Sudo Configuration]
 
 ## Overview
 
