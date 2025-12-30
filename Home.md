@@ -2,21 +2,21 @@
 ## Ubuntu/Linux Server Security Configuration
 
 ## Table of Contents
-1. [[USB Storage Disable]
-2. [[Filesystem Hardening]
-3. [[System Updates]
-4. [[AppArmor Configuration]
-5. [[GRUB Security]
-6. [[Kernel Hardening]
-7. [[Core Dumps Management]
-8. [[Login Banners]
-9. [[Service Hardening]
-10. [[Firewall Configuration]
-11. [[Time Synchronization]
-12. [[Cron Access Control]
-13. [[Network Security]
-14. [[SSH Hardening]
-15. [[Sudo Configuration]
+1. [USB Storage Disable]
+2. [Filesystem Hardening]
+3. [System Updates]
+4. [AppArmor Configuration]
+5. [GRUB Security]
+6. [Kernel Hardening]
+7. [Core Dumps Management]
+8. [Login Banners]
+9. [Service Hardening]
+10.[Firewall Configuration]
+11.[Time Synchronization]
+12.[Cron Access Control]
+13.[Network Security]
+14.[SSH Hardening]
+15.[Sudo Configuration]
 
 ## Overview
 
